@@ -359,7 +359,6 @@ paths:
                 example:
                   - indy
                   - ebsi
-                  - ion
                   - cheqd
                   - key
   "/traits":
