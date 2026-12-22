@@ -20,15 +20,6 @@ spring:
 
 uniregistrar:
   drivers:
-    - method: btcr
-      url: http://driver-did-btcr:9080/
-      propertiesEndpoint: 'true'
-      traits:
-        updatable: true
-        deactivatable: true
-        enumerable: true
-        historyAvailable: true
-        humanReadable: false
     - method: v1
       url: http://driver-did-v1:9080/
       propertiesEndpoint: 'true'
